@@ -1,0 +1,77 @@
+[
+  {
+    "id": "q1",
+    "question": "What is the difference between equity_sdk and the app module?",
+    "expected_source_substrings": ["README.md", "overview.md"]
+  },
+  {
+    "id": "q2",
+    "question": "What dependency injection framework does this project use?",
+    "expected_source_substrings": ["README.md", "overview.md"]
+  },
+  {
+    "id": "q3",
+    "question": "What are the four build flavors?",
+    "expected_source_substrings": ["README.md"]
+  },
+  {
+    "id": "q4",
+    "question": "What is agentic development and /android-dev?",
+    "expected_source_substrings": ["AGENTIC_DEVELOPMENT.md"]
+  },
+  {
+    "id": "q5",
+    "question": "What commands should run before submitting a PR?",
+    "expected_source_substrings": ["CLAUDE.md", "README.md"]
+  },
+  {
+    "id": "q6",
+    "question": "What is MVVM and LiveData in this architecture?",
+    "expected_source_substrings": ["overview.md"]
+  },
+  {
+    "id": "q7",
+    "question": "What is PaytmInteractor?",
+    "expected_source_substrings": ["overview.md"]
+  },
+  {
+    "id": "q8",
+    "question": "What are foundry casts used for?",
+    "expected_source_substrings": ["AGENTS.md"]
+  },
+  {
+    "id": "q9",
+    "question": "How does the host application integrate with the SDK?",
+    "expected_source_substrings": ["overview.md", "README.md"]
+  },
+  {
+    "id": "q10",
+    "question": "What testing frameworks are used?",
+    "expected_source_substrings": ["README.md", "testing.md"]
+  },
+  {
+    "id": "q11",
+    "question": "What is MCP in agentic development?",
+    "expected_source_substrings": ["AGENTIC_DEVELOPMENT.md"]
+  },
+  {
+    "id": "q12",
+    "question": "What are the core rules for AI agents in this repo?",
+    "expected_source_substrings": ["AGENTS.md"]
+  },
+  {
+    "id": "q13",
+    "question": "What modules exist under equity dashboard?",
+    "expected_source_substrings": ["README.md", "overview.md"]
+  },
+  {
+    "id": "q14",
+    "question": "What is the Constitution for FE Agent?",
+    "expected_source_substrings": ["AGENTIC_DEVELOPMENT.md"]
+  },
+  {
+    "id": "q15",
+    "question": "Where is Flutter broadcast sync documented?",
+    "expected_source_substrings": ["FLUTTER_BROADCAST"]
+  }
+]
